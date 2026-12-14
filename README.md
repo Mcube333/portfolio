@@ -38,7 +38,8 @@ and the code projects include a PII check where relevant.
 | [**appium-java-mobile-showcase**](https://github.com/Mcube333/appium-java-mobile-showcase) | Android automation that runs on a local emulator or LambdaTest real devices with one flag; thread-local drivers, accessibility-id locators, explicit waits only | Java 17, Appium 2 (UiAutomator2), TestNG, Allure, GitHub Actions |
 | [**k6-performance-showcase**](https://github.com/Mcube333/k6-performance-showcase) | Performance tests with SLO thresholds that make performance a pass/fail CI gate; smoke, load, stress, spike, soak and breakpoint profiles | k6 (JavaScript), GitHub Actions |
 | [**analytics-event-validator**](https://github.com/Mcube333/analytics-event-validator) | Checks analytics tracking against a tracking plan, from a HAR file or live inside Playwright tests; catches PII leaks, missing or renamed events, wrong types and double fires | Java, Maven, Playwright, GitHub Actions |
-| [**claude-skills-for-qa**](https://github.com/Mcube333/claude-skills-for-qa) | 19 reusable AI skills for QA work: PRD to test cases, test automation writers, flaky-test debugging, analytics audits, RCA, regression planning and more | Markdown skills, Python helpers |
+| [**claude-skills-for-qa**](https://github.com/Mcube333/claude-skills-for-qa) | 19 reusable AI skills for QA work: PRD to test cases, test automation writers, flaky-test debugging, analytics audits, RCA, regression planning, and project intelligence | Markdown skills, Python helpers |
+| [**prompt-crafter**](https://github.com/Mcube333/prompt-crafter) | Turns everyday-language requirements into structured, secret-masked AI prompts with 7 eval cases | Agent Skill, Markdown |
 
 ## How the pieces fit
 
